@@ -1,0 +1,7 @@
+{
+  "name": "Peru",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
